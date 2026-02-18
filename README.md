@@ -1,7 +1,9 @@
 ### Helmet Detection using YOLOv8 (Deep Learning Project)
 #### Project Overview
 This project is a real-time helmet detection system built using YOLOv8 and Computer Vision.The model detects whether motorcyclists are wearing helmets or not from images.
+
 **It can be used in:**
+
 -Traffic surveillance systems
 - Smart city monitoring
 - Road safety enforcement
