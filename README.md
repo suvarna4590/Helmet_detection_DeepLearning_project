@@ -38,4 +38,4 @@ https://huggingface.co/spaces/chilukasuvarna4590/Helmet_detection_DeepLearning_p
 - Bounding box visualization
 - Confidence score detection
 - Streamlit web interface
-✔ Deployable on cloud (HuggingFace/AWS)
+- Deployable on cloud (HuggingFace/AWS)
