@@ -4,7 +4,7 @@ This project is a real-time helmet detection system built using YOLOv8 and Compu
 
 #### **It can be used in:**
 
--Traffic surveillance systems
+- Traffic surveillance systems
 - Smart city monitoring
 - Road safety enforcement
 - AI-based violation detection
